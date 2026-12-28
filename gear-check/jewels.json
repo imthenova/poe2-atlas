@@ -1,0 +1,1704 @@
+{
+"date": "2026-12-26",
+"source": "official trade site, instant buyout",
+"mods": [
+{
+"id": "m0",
+"en": "(4—6)% increased Area of Effect",
+"zh": "增加(4—6)%範圍效果",
+"show": "範圍效果",
+"lo": 4,
+"hi": 6
+},
+{
+"id": "m1",
+"en": "(12—18)% increased Armour",
+"zh": "增加(12—18)%護甲值",
+"show": "護甲值",
+"lo": 12,
+"hi": 18
+},
+{
+"id": "m2",
+"en": "Break (8—12)% increased Armour",
+"zh": "增加(8—12)%護甲值破壞",
+"show": "護甲值破壞",
+"lo": 8,
+"hi": 12
+},
+{
+"id": "m3",
+"en": "(12—18)% increased Armour Break Duration",
+"zh": "增加(12—18)%護甲破壞持續時間",
+"show": "護甲破壞持續時間",
+"lo": 12,
+"hi": 18
+},
+{
+"id": "m4",
+"en": "(8—12)% increased Attack Damage",
+"zh": "增加(8—12)%攻擊傷害",
+"show": "攻擊傷害",
+"lo": 8,
+"hi": 12
+},
+{
+"id": "m5",
+"en": "(6—9)% increased Bleeding Duration",
+"zh": "增加(6—9)%流血持續時間",
+"show": "流血持續時間",
+"lo": 6,
+"hi": 9
+},
+{
+"id": "m6",
+"en": "(4—6)% increased Block chance",
+"zh": "增加(4—6)%格擋機率",
+"show": "格擋機率",
+"lo": 4,
+"hi": 6
+},
+{
+"id": "m7",
+"en": "(12—18)% increased Magnitude of Damaging Ailments you inflict with Critical Hits",
+"zh": "增加(12—18)%你以暴擊施加之傷害型異常狀態的幅度",
+"show": "你以暴擊施加之傷害型異常狀態的幅度",
+"lo": 12,
+"hi": 18
+},
+{
+"id": "m8",
+"en": "(12—18)% increased Critical Damage Bonus",
+"zh": "增加(12—18)%暴擊傷害加成",
+"show": "暴擊傷害加成",
+"lo": 12,
+"hi": 18
+},
+{
+"id": "m9",
+"en": "(16—24)% increased Damage against Enemies with Fully Broken Armour",
+"zh": "增加(16—24)%對完全破甲敵人造成的傷害",
+"show": "對完全破甲敵人造成的傷害",
+"lo": 16,
+"hi": 24
+},
+{
+"id": "m10",
+"en": "(8—12)% increased Elemental Damage",
+"zh": "增加(8—12)%元素傷害",
+"show": "元素傷害",
+"lo": 8,
+"hi": 12
+},
+{
+"id": "m11",
+"en": "Empowered Attacks deal (12—18)% increased Damage",
+"zh": "增加(12—18)%強化攻擊造成的傷害",
+"show": "強化攻擊造成的傷害",
+"lo": 12,
+"hi": 18
+},
+{
+"id": "m12",
+"en": "(8—12)% increased Fire Damage",
+"zh": "增加(8—12)%火焰傷害",
+"show": "火焰傷害",
+"lo": 8,
+"hi": 12
+},
+{
+"id": "m13",
+"en": "Damage Penetrates (6—9)% Fire Resistance",
+"zh": "傷害穿透(6—9)%火焰抗性",
+"show": "傷害穿透火焰抗性",
+"lo": 6,
+"hi": 9
+},
+{
+"id": "m14",
+"en": "(12—18)% increased Flammability Magnitude",
+"zh": "增加(12—18)%易燃幅度",
+"show": "易燃幅度",
+"lo": 12,
+"hi": 18
+},
+{
+"id": "m15",
+"en": "(8—12)% increased Ignite Magnitude",
+"zh": "增加(8—12)%點燃幅度",
+"show": "點燃幅度",
+"lo": 8,
+"hi": 12
+},
+{
+"id": "m16",
+"en": "(6—9)% increased Skill Effect Duration",
+"zh": "增加(6—9)%技能效果持續時間",
+"show": "技能效果持續時間",
+"lo": 6,
+"hi": 9
+},
+{
+"id": "m17",
+"en": "(8—12)% increased Knockback Distance",
+"zh": "增加(8—12)%擊退距離",
+"show": "擊退距離",
+"lo": 8,
+"hi": 12
+},
+{
+"id": "m18",
+"en": "(4—6)% of Skill Mana Costs Converted to Life Costs",
+"zh": "(4—6)%技能魔力消耗轉換為生命消耗",
+"show": "技能魔力消耗轉換為生命消耗",
+"lo": 4,
+"hi": 6
+},
+{
+"id": "m19",
+"en": "(8—12)% increased amount of Life Leeched",
+"zh": "增加(8—12)%生命偷取量",
+"show": "生命偷取量",
+"lo": 8,
+"hi": 12
+},
+{
+"id": "m20",
+"en": "(6—9)% increased Life Regeneration rate",
+"zh": "增加(6—9)%生命回復率",
+"show": "生命回復率",
+"lo": 6,
+"hi": 9
+},
+{
+"id": "m21",
+"en": "(9—12)% increased Damage with Maces",
+"zh": "增加(9—12)%錘傷害",
+"show": "錘傷害",
+"lo": 9,
+"hi": 12
+},
+{
+"id": "m22",
+"en": "(16—24)% increased Stun Buildup with Maces",
+"zh": "使用錘時，增加(16—24)%暈眩累積",
+"show": "增加暈眩累積",
+"lo": 16,
+"hi": 24
+},
+{
+"id": "m23",
+"en": "+1% to Maximum Fire Resistance",
+"zh": "+1%最大火焰抗性",
+"show": "最大火焰抗性",
+"lo": 1,
+"hi": 1
+},
+{
+"id": "m24",
+"en": "+(1—2) to Maximum Rage",
+"zh": "+(1—2)層最大盛怒",
+"show": "最大盛怒",
+"lo": 1,
+"hi": 2
+},
+{
+"id": "m25",
+"en": "(8—12)% increased Melee Damage",
+"zh": "增加(8—12)%近戰傷害",
+"show": "近戰傷害",
+"lo": 8,
+"hi": 12
+},
+{
+"id": "m26",
+"en": "Minions have (5—8)% increased Area of Effect",
+"zh": "增加(5—8)%召喚物的範圍效果",
+"show": "召喚物的範圍效果",
+"lo": 5,
+"hi": 8
+},
+{
+"id": "m27",
+"en": "Minions have (8—12)% increased maximum Life",
+"zh": "召喚物增加(8—12)%最大生命",
+"show": "召喚物增加最大生命",
+"lo": 8,
+"hi": 12
+},
+{
+"id": "m28",
+"en": "Minions have (9—12)% additional Physical Damage Reduction",
+"zh": "召喚物有(9—12)%額外物理傷害減免",
+"show": "召喚物有額外物理傷害減免",
+"lo": 9,
+"hi": 12
+},
+{
+"id": "m29",
+"en": "(8—12)% increased Global Physical Damage",
+"zh": "增加(8—12)%全域物理傷害",
+"show": "全域物理傷害",
+"lo": 8,
+"hi": 12
+},
+{
+"id": "m30",
+"en": "Gain 1 Rage on Melee Hit",
+"zh": "近戰擊中時，獲得1層盛怒",
+"show": "近戰擊中時獲得盛怒",
+"lo": 1,
+"hi": 1
+},
+{
+"id": "m31",
+"en": "Gain (1—3) Rage when Hit by an Enemy",
+"zh": "遭敵人擊中時，獲得(1—3)層盛怒",
+"show": "遭敵人擊中時獲得盛怒",
+"lo": 1,
+"hi": 3
+},
+{
+"id": "m32",
+"en": "(20—30)% increased Armour, Evasion and Energy Shield from Equipped Shield",
+"zh": "增加(20—30)%來自裝備盾牌的護甲、閃避與能量護盾",
+"show": "來自裝備盾牌的護甲、閃避與能量護盾",
+"lo": 20,
+"hi": 30
+},
+{
+"id": "m33",
+"en": "(12—18)% increased Stun Buildup",
+"zh": "增加(12—18)%暈眩累積",
+"show": "暈眩累積",
+"lo": 12,
+"hi": 18
+},
+{
+"id": "m34",
+"en": "(9—12)% increased Stun Threshold",
+"zh": "增加(9—12)%暈眩門檻",
+"show": "暈眩門檻",
+"lo": 9,
+"hi": 12
+},
+{
+"id": "m35",
+"en": "(8—12)% increased Magnitude of Bleeding you inflict",
+"zh": "增加(8—12)%你所施加之流血的幅度",
+"show": "你所施加之流血的幅度",
+"lo": 8,
+"hi": 12
+},
+{
+"id": "m36",
+"en": "(9—12)% increased Damage with Swords",
+"zh": "增加(9—12)%劍的傷害",
+"show": "劍的傷害",
+"lo": 9,
+"hi": 12
+},
+{
+"id": "m37",
+"en": "(12—18)% increased Thorns damage",
+"zh": "增加(12—18)%荊棘傷害",
+"show": "荊棘傷害",
+"lo": 12,
+"hi": 18
+},
+{
+"id": "m38",
+"en": "(12—16)% increased Totem Damage",
+"zh": "增加(12—16)%圖騰傷害",
+"show": "圖騰傷害",
+"lo": 12,
+"hi": 16
+},
+{
+"id": "m39",
+"en": "(12—18)% increased Totem Life",
+"zh": "增加(12—18)%圖騰生命",
+"show": "圖騰生命",
+"lo": 12,
+"hi": 18
+},
+{
+"id": "m40",
+"en": "(12—18)% increased Totem Placement speed",
+"zh": "增加(12—18)%圖騰設置速度",
+"show": "圖騰設置速度",
+"lo": 12,
+"hi": 18
+},
+{
+"id": "m41",
+"en": "(8—12)% increased Warcry Cooldown Recovery Rate",
+"zh": "增加(8—12)%戰吼冷卻時間恢復率",
+"show": "戰吼冷卻時間恢復率",
+"lo": 8,
+"hi": 12
+},
+{
+"id": "m42",
+"en": "(12—18)% increased Damage with Warcries",
+"zh": "增加(12—18)%戰吼傷害",
+"show": "戰吼傷害",
+"lo": 12,
+"hi": 18
+},
+{
+"id": "m43",
+"en": "(12—18)% increased Warcry Speed",
+"zh": "增加(12—18)%戰吼速度",
+"show": "戰吼速度",
+"lo": 12,
+"hi": 18
+},
+{
+"id": "m44",
+"en": "(14—21)% increased Glory generation for Banner Skills",
+"zh": "鬥旗技能增加(14—21)%生成的榮耀",
+"show": "鬥旗技能增加生成的榮耀",
+"lo": 14,
+"hi": 21
+},
+{
+"id": "m45",
+"en": "Banner Skills have (9—12)% increased Area of Effect",
+"zh": "鬥旗技能增加(9—12)%範圍效果",
+"show": "鬥旗技能增加範圍效果",
+"lo": 9,
+"hi": 12
+},
+{
+"id": "m46",
+"en": "Banner Skills have (16—24)% increased Duration",
+"zh": "鬥旗技能增加(16—24)%持續時間",
+"show": "鬥旗技能增加持續時間",
+"lo": 16,
+"hi": 24
+},
+{
+"id": "m47",
+"en": "(16—24)% increased Presence Area of Effect",
+"zh": "增加(16—24)%存在範圍的範圍效果",
+"show": "存在範圍的範圍效果",
+"lo": 16,
+"hi": 24
+},
+{
+"id": "m48",
+"en": "Sand Disks have (4—6)% increased Area of Effect",
+"zh": "沙盤增加(4—6)%範圍效果",
+"show": "沙盤增加範圍效果",
+"lo": 4,
+"hi": 6
+},
+{
+"id": "m49",
+"en": "(4—6)% increased Sand Disk Travel Distance",
+"zh": "增加(4—6)%沙盤的移動距離",
+"show": "沙盤的移動距離",
+"lo": 4,
+"hi": 6
+},
+{
+"id": "m50",
+"en": "(6—10)% Surpassing Chance to create an additional Fissure",
+"zh": "(6—10)%滿溢機率創造一個額外裂縫",
+"show": "滿溢機率創造一個額外裂縫",
+"lo": 6,
+"hi": 10
+},
+{
+"id": "m51",
+"en": "(5—15)% increased Damage while Shapeshifted",
+"zh": "變形期間增加(5—15)%傷害",
+"show": "變形期間增加傷害",
+"lo": 5,
+"hi": 15
+},
+{
+"id": "m52",
+"en": "(5—15)% increased Damage with Plant Skills",
+"zh": "植物技能增加(5—15)%傷害",
+"show": "植物技能增加傷害",
+"lo": 5,
+"hi": 15
+},
+{
+"id": "m53",
+"en": "(4—8)% increased Warcry Buff Effect",
+"zh": "增加(4—8)%戰吼增益效果",
+"show": "戰吼增益效果",
+"lo": 4,
+"hi": 8
+},
+{
+"id": "m54",
+"en": "(5—10)% increased Evasion Rating",
+"zh": "增加(5—10)%閃避值",
+"show": "閃避值",
+"lo": 5,
+"hi": 10
+},
+{
+"id": "m55",
+"en": "(5—10)% increased maximum Energy Shield",
+"zh": "增加(5—10)%最大能量護盾",
+"show": "最大能量護盾",
+"lo": 5,
+"hi": 10
+},
+{
+"id": "m56",
+"en": "(4—8)% increased Lightning Damage",
+"zh": "增加(4—8)%閃電傷害",
+"show": "閃電傷害",
+"lo": 4,
+"hi": 8
+},
+{
+"id": "m57",
+"en": "Damage Penetrates (4—7)% Lightning Resistance",
+"zh": "傷害穿透(4—7)%閃電抗性",
+"show": "傷害穿透閃電抗性",
+"lo": 4,
+"hi": 7
+},
+{
+"id": "m58",
+"en": "(4—8)% increased Cold Damage",
+"zh": "增加(4—8)%冰冷傷害",
+"show": "冰冷傷害",
+"lo": 4,
+"hi": 8
+},
+{
+"id": "m59",
+"en": "Damage Penetrates (4—7)% Cold Resistance",
+"zh": "傷害穿透(4—7)%冰冷抗性",
+"show": "傷害穿透冰冷抗性",
+"lo": 4,
+"hi": 7
+},
+{
+"id": "m60",
+"en": "Companions deal (5—10)% increased Damage",
+"zh": "增加(5—10)%盟友造成的傷害",
+"show": "盟友造成的傷害",
+"lo": 5,
+"hi": 10
+},
+{
+"id": "m61",
+"en": "Companions have (5—10)% increased maximum Life",
+"zh": "增加(5—10)%盟友的最大生命",
+"show": "盟友的最大生命",
+"lo": 5,
+"hi": 10
+},
+{
+"id": "m62",
+"en": "(4—8)% increased Magnitude of Ailments you inflict",
+"zh": "增加(4—8)%你所施加之異常狀態的幅度",
+"show": "你所施加之異常狀態的幅度",
+"lo": 4,
+"hi": 8
+},
+{
+"id": "m63",
+"en": "(4—8)% increased Chaos Damage",
+"zh": "增加(4—8)%混沌傷害",
+"show": "混沌傷害",
+"lo": 4,
+"hi": 8
+},
+{
+"id": "m64",
+"en": "(3—6)% increased Withered Magnitude",
+"zh": "增加(3—6)%凋零幅度",
+"show": "凋零幅度",
+"lo": 3,
+"hi": 6
+},
+{
+"id": "m65",
+"en": "Aura Skills have (2—4)% increased Magnitudes",
+"zh": "光環技能增加(2—4)%幅度",
+"show": "光環技能增加幅度",
+"lo": 2,
+"hi": 4
+},
+{
+"id": "m66",
+"en": "(4—8)% increased Exposure Effect",
+"zh": "增加(4—8)%曝曬效果",
+"show": "曝曬效果",
+"lo": 4,
+"hi": 8
+},
+{
+"id": "m67",
+"en": "(10—20)% increased Magnitude of Abyssal Wasting you inflict",
+"zh": "你造成深淵耗損時，增加(10—20)%其幅度",
+"show": "你造成深淵耗損時增加其幅度",
+"lo": 10,
+"hi": 20
+},
+{
+"id": "m68",
+"en": "(4—8)% increased Spell Damage",
+"zh": "增加(4—8)%法術傷害",
+"show": "法術傷害",
+"lo": 4,
+"hi": 8
+},
+{
+"id": "m69",
+"en": "Minions deal (4—8)% increased Damage",
+"zh": "增加(4—8)%召喚物造成的傷害",
+"show": "召喚物造成的傷害",
+"lo": 4,
+"hi": 8
+},
+{
+"id": "m70",
+"en": "(1—2)% increased Strength",
+"zh": "增加(1—2)%力量",
+"show": "力量",
+"lo": 1,
+"hi": 2
+},
+{
+"id": "m71",
+"en": "(1—2)% increased Dexterity",
+"zh": "增加(1—2)%敏捷",
+"show": "敏捷",
+"lo": 1,
+"hi": 2
+},
+{
+"id": "m72",
+"en": "(1—2)% increased Intelligence",
+"zh": "增加(1—2)%智慧",
+"show": "智慧",
+"lo": 1,
+"hi": 2
+},
+{
+"id": "m73",
+"en": "(8—12)% increased chance to inflict Ailments",
+"zh": "增加(8—12)%造成異常狀態的機率",
+"show": "造成異常狀態的機率",
+"lo": 8,
+"hi": 12
+},
+{
+"id": "m74",
+"en": "(2—4)% increased Cast Speed",
+"zh": "增加(2—4)%施法速度",
+"show": "施法速度",
+"lo": 2,
+"hi": 4
+},
+{
+"id": "m75",
+"en": "(16—24)% increased Chill Duration on Enemies",
+"zh": "增加(16—24)%敵人身上的冰緩持續時間",
+"show": "敵人身上的冰緩持續時間",
+"lo": 16,
+"hi": 24
+},
+{
+"id": "m76",
+"en": "(12—18)% increased Damage if you have Consumed a Corpse Recently",
+"zh": "若你近期消耗過屍體，增加(12—18)%傷害",
+"show": "若你近期消耗過屍體增加傷害",
+"lo": 12,
+"hi": 18
+},
+{
+"id": "m77",
+"en": "(8—12)% increased Area of Effect of Curses",
+"zh": "增加(8—12)%詛咒範圍效果",
+"show": "詛咒範圍效果",
+"lo": 8,
+"hi": 12
+},
+{
+"id": "m78",
+"en": "8% faster Curse Activation",
+"zh": "詛咒啟動速度加快8%",
+"show": "詛咒啟動速度加快",
+"lo": 1,
+"hi": 1
+},
+{
+"id": "m79",
+"en": "(16—24)% increased Curse Duration",
+"zh": "增加(16—24)%詛咒持續時間",
+"show": "詛咒持續時間",
+"lo": 16,
+"hi": 24
+},
+{
+"id": "m80",
+"en": "(2—4)% increased Curse Magnitudes",
+"zh": "增加(2—4)%詛咒幅度",
+"show": "詛咒幅度",
+"lo": 2,
+"hi": 4
+},
+{
+"id": "m81",
+"en": "(9—12)% increased Damage with Daggers",
+"zh": "增加(9—12)%匕首傷害",
+"show": "匕首傷害",
+"lo": 9,
+"hi": 12
+},
+{
+"id": "m82",
+"en": "6% of Damage is taken from Mana before Life",
+"zh": "生命值所受的6%傷害由魔力扣除",
+"show": "生命值所受的傷害由魔力扣除",
+"lo": 1,
+"hi": 1
+},
+{
+"id": "m83",
+"en": "(6—9)% increased Duration of Damaging Ailments on Enemies",
+"zh": "增加(6—9)%敵人身上的傷害型異常狀態持續時間",
+"show": "敵人身上的傷害型異常狀態持續時間",
+"lo": 6,
+"hi": 9
+},
+{
+"id": "m84",
+"en": "Debuffs on you expire (6—9)% faster",
+"zh": "你身上的減益效果加快(6—9)%失效",
+"show": "你身上的減益效果加快失效",
+"lo": 6,
+"hi": 9
+},
+{
+"id": "m85",
+"en": "Meta Skills gain (4—8)% increased Energy",
+"zh": "增加(4—8)%主要技能獲得能量",
+"show": "主要技能獲得能量",
+"lo": 4,
+"hi": 8
+},
+{
+"id": "m86",
+"en": "(10—15)% faster start of Energy Shield Recharge",
+"zh": "能量護盾開始充能速度加快(10—15)%",
+"show": "能量護盾開始充能速度加快",
+"lo": 10,
+"hi": 15
+},
+{
+"id": "m87",
+"en": "Damaging Ailments deal damage (4—6)% faster",
+"zh": "傷害型異常狀態造成傷害加速(4—6)%",
+"show": "傷害型異常狀態造成傷害加速",
+"lo": 4,
+"hi": 6
+},
+{
+"id": "m88",
+"en": "(32—48)% increased Energy Shield from Equipped Focus",
+"zh": "增加(32—48)%來自已裝備法器的能量護盾",
+"show": "來自已裝備法器的能量護盾",
+"lo": 32,
+"hi": 48
+},
+{
+"id": "m89",
+"en": "(12—18)% increased Freeze Buildup",
+"zh": "增加(12—18)%冰凍累積",
+"show": "冰凍累積",
+"lo": 12,
+"hi": 18
+},
+{
+"id": "m90",
+"en": "(20—30)% increased Freeze Threshold",
+"zh": "增加(20—30)%冰凍門檻",
+"show": "冰凍門檻",
+"lo": 20,
+"hi": 30
+},
+{
+"id": "m91",
+"en": "Recover (1—2)% of maximum Life on Kill",
+"zh": "擊殺時恢復(1—2)%生命",
+"show": "擊殺時恢復生命",
+"lo": 1,
+"hi": 2
+},
+{
+"id": "m92",
+"en": "(2—3)% of Damage taken Recouped as Life",
+"zh": "承受的(2—3)%傷害補償為生命",
+"show": "承受的傷害補償為生命",
+"lo": 2,
+"hi": 3
+},
+{
+"id": "m93",
+"en": "Recover (1—2)% of maximum Mana on Kill",
+"zh": "擊殺時恢復(1—2)%魔力",
+"show": "擊殺時恢復魔力",
+"lo": 1,
+"hi": 2
+},
+{
+"id": "m94",
+"en": "(8—12)% increased Mana Regeneration Rate",
+"zh": "增加(8—12)%魔力回復率",
+"show": "魔力回復率",
+"lo": 8,
+"hi": 12
+},
+{
+"id": "m95",
+"en": "+1% to Maximum Cold Resistance",
+"zh": "+1%最大冰冷抗性",
+"show": "最大冰冷抗性",
+"lo": 1,
+"hi": 1
+},
+{
+"id": "m96",
+"en": "Minions have (2—4)% increased Attack and Cast Speed",
+"zh": "召喚物增加(2—4)%攻擊和施法速度",
+"show": "召喚物增加攻擊和施法速度",
+"lo": 2,
+"hi": 4
+},
+{
+"id": "m97",
+"en": "Minions have +(8—12)% to Chaos Resistance",
+"zh": "召喚物+(8—12)%混沌抗性",
+"show": "召喚物混沌抗性",
+"lo": 8,
+"hi": 12
+},
+{
+"id": "m98",
+"en": "Minions have (16—24)% increased Critical Damage Bonus",
+"zh": "召喚物增加(16—24)%暴擊傷害加成",
+"show": "召喚物增加暴擊傷害加成",
+"lo": 16,
+"hi": 24
+},
+{
+"id": "m99",
+"en": "Minions have +(6—9)% to all Elemental Resistances",
+"zh": "召喚物+(6—9)%全部元素抗性",
+"show": "召喚物全部元素抗性",
+"lo": 6,
+"hi": 9
+},
+{
+"id": "m100",
+"en": "Offering Skills have (16—24)% increased Duration",
+"zh": "奉獻技能增加(16—24)%持續時間",
+"show": "奉獻技能增加持續時間",
+"lo": 16,
+"hi": 24
+},
+{
+"id": "m101",
+"en": "Offerings have (16—24)% increased Maximum Life",
+"zh": "奉獻增加(16—24)%最大生命",
+"show": "奉獻增加最大生命",
+"lo": 16,
+"hi": 24
+},
+{
+"id": "m102",
+"en": "(12—18)% increased Freeze Buildup with Quarterstaves",
+"zh": "增加(12—18)%細杖的冰凍累積",
+"show": "細杖的冰凍累積",
+"lo": 12,
+"hi": 18
+},
+{
+"id": "m103",
+"en": "(12—18)% increased chance to Shock",
+"zh": "增加(12—18)%感電機率",
+"show": "感電機率",
+"lo": 12,
+"hi": 18
+},
+{
+"id": "m104",
+"en": "(16—24)% increased Shock Duration",
+"zh": "增加(16—24)%感電持續時間",
+"show": "感電持續時間",
+"lo": 16,
+"hi": 24
+},
+{
+"id": "m105",
+"en": "(10—15)% increased Magnitude of Shock you inflict",
+"zh": "增加(10—15)%你所施加之感電的幅度",
+"show": "你所施加之感電的幅度",
+"lo": 10,
+"hi": 15
+},
+{
+"id": "m106",
+"en": "Add (8—12)% of maximum Energy Shield to your Stun Threshold",
+"zh": "增加等同於你(8—12)%最大能量護盾的暈眩門檻",
+"show": "等同於你最大能量護盾的暈眩門檻",
+"lo": 8,
+"hi": 12
+},
+{
+"id": "m107",
+"en": "Add (8—12)% of maximum Energy Shield to your Ailment Threshold",
+"zh": "增加等同於你(8—12)%最大能量護盾的異常狀態門檻",
+"show": "等同於你最大能量護盾的異常狀態門檻",
+"lo": 8,
+"hi": 12
+},
+{
+"id": "m108",
+"en": "(9—12)% increased Trap Damage",
+"zh": "增加(9—12)%陷阱傷害",
+"show": "陷阱傷害",
+"lo": 9,
+"hi": 12
+},
+{
+"id": "m109",
+"en": "Triggered Spells deal (12—16)% increased Spell Damage",
+"zh": "觸發法術增加(12—16)%造成的法術傷害",
+"show": "觸發法術增加造成的法術傷害",
+"lo": 12,
+"hi": 16
+},
+{
+"id": "m110",
+"en": "(6—10)% increased Cooldown Recovery Rate for throwing Traps",
+"zh": "增加(6—10)%投擲陷阱的 冷卻時間恢復率",
+"show": "投擲陷阱的 冷卻時間恢復率",
+"lo": 6,
+"hi": 10
+},
+{
+"id": "m111",
+"en": "Shades have (10—15)% increased maximum Life",
+"zh": "增加(10—15)%幽影最大生命",
+"show": "幽影最大生命",
+"lo": 10,
+"hi": 15
+},
+{
+"id": "m112",
+"en": "(10—15)% increased Shade duration",
+"zh": "增加(10—15)%幽影持續時間",
+"show": "幽影持續時間",
+"lo": 10,
+"hi": 15
+},
+{
+"id": "m113",
+"en": "Hazards have (4—6)% Surpassing Chance to Rearm",
+"zh": "危險有(4—6)%滿溢機率再次武裝",
+"show": "危險有滿溢機率再次武裝",
+"lo": 4,
+"hi": 6
+},
+{
+"id": "m114",
+"en": "Fragment Skills deal (10—15)% increased Damage",
+"zh": "增加(10—15)%碎片技能的傷害",
+"show": "碎片技能的傷害",
+"lo": 10,
+"hi": 15
+},
+{
+"id": "m115",
+"en": "(6—9)% increased Accuracy Rating",
+"zh": "增加(6—9)%命中值",
+"show": "命中值",
+"lo": 6,
+"hi": 9
+},
+{
+"id": "m116",
+"en": "(12—18)% increased Elemental Ailment Threshold",
+"zh": "增加(12—18)%元素異常狀態門檻",
+"show": "元素異常狀態門檻",
+"lo": 12,
+"hi": 18
+},
+{
+"id": "m117",
+"en": "(2—4)% increased Attack Speed",
+"zh": "增加(2—4)%攻擊速度",
+"show": "攻擊速度",
+"lo": 2,
+"hi": 4
+},
+{
+"id": "m118",
+"en": "(6—9)% increased Blind Effect",
+"zh": "增加(6—9)%致盲效果",
+"show": "致盲效果",
+"lo": 6,
+"hi": 9
+},
+{
+"id": "m119",
+"en": "(12—18)% increased Damage with Hits against Rare and Unique Enemies",
+"zh": "擊中對稀有和傳奇增加(12—18)%傷害",
+"show": "擊中對稀有和傳奇增加傷害",
+"lo": 12,
+"hi": 18
+},
+{
+"id": "m120",
+"en": "(8—12)% increased Accuracy Rating with Bows",
+"zh": "使用弓類武器時增加(8—12)%命中值",
+"show": "使用弓類武器時增加命中值",
+"lo": 8,
+"hi": 12
+},
+{
+"id": "m121",
+"en": "(9—12)% increased Damage with Bows",
+"zh": "持弓類武器時增加(9—12)%傷害",
+"show": "持弓類武器時增加傷害",
+"lo": 9,
+"hi": 12
+},
+{
+"id": "m122",
+"en": "Projectiles have (3—5)% chance to Chain an additional time from terrain",
+"zh": "投射物有(3—5)%機率從地形額外連鎖一次",
+"show": "投射物有機率從地形額外連鎖一次",
+"lo": 3,
+"hi": 5
+},
+{
+"id": "m123",
+"en": "(8—12)% increased Charm Effect Duration",
+"zh": "增加(8—12)%護符效果持續時間",
+"show": "護符效果持續時間",
+"lo": 8,
+"hi": 12
+},
+{
+"id": "m124",
+"en": "(8—12)% increased Charm Charges gained",
+"zh": "增加(8—12)%護符充能獲取",
+"show": "護符充能獲取",
+"lo": 8,
+"hi": 12
+},
+{
+"id": "m125",
+"en": "(12—18)% increased Damage while you have an active Charm",
+"zh": "當你有一個作用中的護符，增加(12—18)%傷害",
+"show": "當你有一個作用中的護符增加傷害",
+"lo": 12,
+"hi": 18
+},
+{
+"id": "m126",
+"en": "(3—5)% increased Cooldown Recovery Rate",
+"zh": "增加(3—5)%冷卻時間恢復率",
+"show": "冷卻時間恢復率",
+"lo": 3,
+"hi": 5
+},
+{
+"id": "m127",
+"en": "(9—12)% increased Damage with Crossbows",
+"zh": "增加(9—12)%十字弓傷害",
+"show": "十字弓傷害",
+"lo": 9,
+"hi": 12
+},
+{
+"id": "m128",
+"en": "(10—15)% increased Crossbow Reload speed",
+"zh": "增加(10—15)%十字弓裝填速度",
+"show": "十字弓裝填速度",
+"lo": 10,
+"hi": 15
+},
+{
+"id": "m129",
+"en": "(6—9)% increased Duration of Ignite, Shock and Chill on Enemies",
+"zh": "增加(6—9)%敵人身上的點燃、感電和冰緩持續時間",
+"show": "敵人身上的點燃、感電和冰緩持續時間",
+"lo": 6,
+"hi": 9
+},
+{
+"id": "m130",
+"en": "(6—9)% increased Flask Charges gained",
+"zh": "增加(6—9)%藥劑充能獲取",
+"show": "藥劑充能獲取",
+"lo": 6,
+"hi": 9
+},
+{
+"id": "m131",
+"en": "(6—9)% increased Flask Effect Duration",
+"zh": "增加(6—9)%藥劑效果持續時間",
+"show": "藥劑效果持續時間",
+"lo": 6,
+"hi": 9
+},
+{
+"id": "m132",
+"en": "Projectiles have (10—15)% chance for an additional Projectile when Forking",
+"zh": "投射物分裂時有(10—15)%機率發射1個額外投射物",
+"show": "投射物分裂時有機率發射個額外投射物",
+"lo": 10,
+"hi": 15
+},
+{
+"id": "m133",
+"en": "Herald Skills deal (16—24)% increased Damage",
+"zh": "增加(16—24)%捷光環技能造成的傷害",
+"show": "捷光環技能造成的傷害",
+"lo": 16,
+"hi": 24
+},
+{
+"id": "m134",
+"en": "(8—12)% increased Life Recovery from Flasks",
+"zh": "增加(8—12)%藥劑的生命恢復",
+"show": "藥劑的生命恢復",
+"lo": 8,
+"hi": 12
+},
+{
+"id": "m135",
+"en": "(12—18)% increased Life Flask Charges gained",
+"zh": "增加(12—18)%生命藥劑充能獲取",
+"show": "生命藥劑充能獲取",
+"lo": 12,
+"hi": 18
+},
+{
+"id": "m136",
+"en": "(8—12)% increased Mana Recovery from Flasks",
+"zh": "增加(8—12)%藥劑的魔力恢復",
+"show": "藥劑的魔力恢復",
+"lo": 8,
+"hi": 12
+},
+{
+"id": "m137",
+"en": "(12—18)% increased Mana Flask Charges gained",
+"zh": "增加(12—18)%魔力藥劑充能獲取",
+"show": "魔力藥劑充能獲取",
+"lo": 12,
+"hi": 18
+},
+{
+"id": "m138",
+"en": "(8—12)% increased amount of Mana Leeched",
+"zh": "增加(8—12)%魔力偷取量",
+"show": "魔力偷取量",
+"lo": 8,
+"hi": 12
+},
+{
+"id": "m139",
+"en": "Mark Skills have (8—12)% increased Use Speed",
+"zh": "增加(8—12)%印記技能的施法速度",
+"show": "印記技能的施法速度",
+"lo": 8,
+"hi": 12
+},
+{
+"id": "m140",
+"en": "Mark Skills have (20—30)% increased Skill Effect Duration",
+"zh": "印記技能增加(20—30)%技能效果持續時間",
+"show": "印記技能增加技能效果持續時間",
+"lo": 20,
+"hi": 30
+},
+{
+"id": "m141",
+"en": "(4—8)% increased Effect of your Mark Skills",
+"zh": "增加(4—8)%你的印記技能效果",
+"show": "你的印記技能效果",
+"lo": 4,
+"hi": 8
+},
+{
+"id": "m142",
+"en": "+1% to Maximum Lightning Resistance",
+"zh": "+1%最大閃電抗性",
+"show": "最大閃電抗性",
+"lo": 1,
+"hi": 1
+},
+{
+"id": "m143",
+"en": "(1—2)% increased Movement Speed",
+"zh": "增加(1—2)%移動速度",
+"show": "移動速度",
+"lo": 1,
+"hi": 2
+},
+{
+"id": "m144",
+"en": "+(12—18)% Surpassing chance to Pierce a target",
+"zh": "有+(12—18)%滿溢機率穿透一個目標",
+"show": "滿溢機率穿透一個目標",
+"lo": 12,
+"hi": 18
+},
+{
+"id": "m145",
+"en": "(12—18)% increased Pin Buildup",
+"zh": "增加(12—18)%釘身累積",
+"show": "釘身累積",
+"lo": 12,
+"hi": 18
+},
+{
+"id": "m146",
+"en": "(8—12)% increased Magnitude of Poison you inflict",
+"zh": "增加(8—12)%你所施加之中毒的幅度",
+"show": "你所施加之中毒的幅度",
+"lo": 8,
+"hi": 12
+},
+{
+"id": "m147",
+"en": "(6—9)% increased Poison Duration",
+"zh": "增加(6—9)%中毒持續時間",
+"show": "中毒持續時間",
+"lo": 6,
+"hi": 9
+},
+{
+"id": "m148",
+"en": "(8—12)% increased Projectile Damage",
+"zh": "增加(8—12)%投射物傷害",
+"show": "投射物傷害",
+"lo": 8,
+"hi": 12
+},
+{
+"id": "m149",
+"en": "(4—8)% increased Projectile Speed",
+"zh": "增加(4—8)%投射物速度",
+"show": "投射物速度",
+"lo": 4,
+"hi": 8
+},
+{
+"id": "m150",
+"en": "(9—12)% increased Damage with Quarterstaves",
+"zh": "增加(9—12)%細杖傷害",
+"show": "細杖傷害",
+"lo": 9,
+"hi": 12
+},
+{
+"id": "m151",
+"en": "(4—6)% increased bonuses gained from Equipped Quiver",
+"zh": "增加(4—6)%從已裝備箭袋獲得的加成",
+"show": "從已裝備箭袋獲得的加成",
+"lo": 4,
+"hi": 6
+},
+{
+"id": "m152",
+"en": "6% reduced Slowing Potency of Debuffs on You",
+"zh": "減少6%你身上的減益效果緩速程度",
+"show": "減少你身上的減益效果緩速程度",
+"lo": 1,
+"hi": 1
+},
+{
+"id": "m153",
+"en": "(9—12)% increased Damage with Spears",
+"zh": "增加(9—12)%長矛傷害",
+"show": "長矛傷害",
+"lo": 9,
+"hi": 12
+},
+{
+"id": "m154",
+"en": "(16—24)% increased Stun Threshold if you haven't been Stunned Recently",
+"zh": "若你近期未遭暈眩，增加(16—24)%暈眩門檻",
+"show": "若你近期未遭暈眩增加暈眩門檻",
+"lo": 16,
+"hi": 24
+},
+{
+"id": "m155",
+"en": "(12—18)% increased Projectile Damage if you've dealt a Melee Hit in the past eight seconds",
+"zh": "如果你在過去8秒內以近戰擊中，增加(12—18)%則投射物傷害",
+"show": "如果你在過去秒內以近戰擊中增加則投射物傷害",
+"lo": 12,
+"hi": 18
+},
+{
+"id": "m156",
+"en": "(12—18)% increased Melee Damage if you've dealt a Projectile Attack Hit in the past eight seconds",
+"zh": "如果你在過去8秒內以投射物攻擊擊中，增加(12—18)%近戰傷害",
+"show": "如果你在過去秒內以投射物攻擊擊中增加近戰傷害",
+"lo": 12,
+"hi": 18
+},
+{
+"id": "m157",
+"en": "(16—24)% increased Parry Damage",
+"zh": "增加(16—24)%招架傷害",
+"show": "招架傷害",
+"lo": 16,
+"hi": 24
+},
+{
+"id": "m158",
+"en": "(10—15)% increased Parried Debuff Duration",
+"zh": "增加(10—15)%受招架減益效果持續時間",
+"show": "受招架減益效果持續時間",
+"lo": 10,
+"hi": 15
+},
+{
+"id": "m159",
+"en": "(16—24)% increased Stun Threshold while Parrying",
+"zh": "招架期間增加(16—24)%暈眩門檻",
+"show": "招架期間增加暈眩門檻",
+"lo": 16,
+"hi": 24
+},
+{
+"id": "m160",
+"en": "(12—18)% increased Hazard Damage",
+"zh": "增加(12—18)%危險的傷害",
+"show": "危險的傷害",
+"lo": 12,
+"hi": 18
+},
+{
+"id": "m161",
+"en": "(10—15)% increased Damage with Ambushing Skills",
+"zh": "增加(10—15)%伏擊技能的傷害",
+"show": "伏擊技能的傷害",
+"lo": 10,
+"hi": 15
+},
+{
+"id": "m162",
+"en": "(8—12)% increased Impale Magnitude",
+"zh": "增加(8—12)%穿刺幅度",
+"show": "穿刺幅度",
+"lo": 8,
+"hi": 12
+},
+{
+"id": "m163",
+"en": "(6—10)% Surpassing chance to extract an additional Impale",
+"zh": "(6—10)%滿溢機率穿刺可以被額外抽取一次",
+"show": "滿溢機率穿刺可以被額外抽取一次",
+"lo": 6,
+"hi": 10
+},
+{
+"id": "m164",
+"en": "You can apply +(1—2) Maximum Impales on targets",
+"zh": "+(1—2)你可以在目標身上施加的最大穿刺數量",
+"show": "你可以在目標身上施加的最大穿刺數量",
+"lo": 1,
+"hi": 2
+}
+],
+"rules": [
+{
+"need": {
+"m65": 4
+},
+"ex": 6086.0
+},
+{
+"need": {
+"m65": 2
+},
+"ex": 5012.0
+},
+{
+"need": {
+"m96": 2,
+"m98": 16
+},
+"ex": 3580.0
+},
+{
+"need": {
+"m146": 8,
+"m87": 4
+},
+"ex": 2148.0
+},
+{
+"need": {
+"m117": 2,
+"m23": 1
+},
+"ex": 895.0
+},
+{
+"need": {
+"m70": 2
+},
+"ex": 716.0
+},
+{
+"need": {
+"m24": 1,
+"m23": 1
+},
+"ex": 716.0
+},
+{
+"need": {
+"m143": 1,
+"m117": 2
+},
+"ex": 286.0
+},
+{
+"need": {
+"m67": 15
+},
+"ex": 214.8
+},
+{
+"need": {
+"m70": 1
+},
+"ex": 193.1
+},
+{
+"need": {
+"m24": 1,
+"m30": 1
+},
+"ex": 143.0
+},
+{
+"need": {
+"m69": 4,
+"m96": 2
+},
+"ex": 121.6
+},
+{
+"need": {
+"m29": 8,
+"m30": 1,
+"m23": 1
+},
+"ex": 114.4
+},
+{
+"need": {
+"m69": 4,
+"m98": 16
+},
+"ex": 100.0
+},
+{
+"need": {
+"m66": 6
+},
+"ex": 94.1
+},
+{
+"need": {
+"m24": 2
+},
+"ex": 93.0
+},
+{
+"need": {
+"m24": 1,
+"m29": 4
+},
+"ex": 71.5
+},
+{
+"need": {
+"m4": 4,
+"m36": 9
+},
+"ex": 71.5
+},
+{
+"need": {
+"m4": 11,
+"m30": 1,
+"m34": 9
+},
+"ex": 57.2
+},
+{
+"need": {
+"m53": 6
+},
+"ex": 53.6
+},
+{
+"need": {
+"m72": 2
+},
+"ex": 46.0
+},
+{
+"need": {
+"m4": 4,
+"m30": 1
+},
+"ex": 42.9
+},
+{
+"need": {
+"m98": 24
+},
+"ex": 35.8
+},
+{
+"need": {
+"m4": 4,
+"m117": 2
+},
+"ex": 28.6
+},
+{
+"need": {
+"m24": 1,
+"m8": 12
+},
+"ex": 28.6
+},
+{
+"need": {
+"m36": 9,
+"m30": 1
+},
+"ex": 28.6
+},
+{
+"need": {
+"m4": 4,
+"m148": 8
+},
+"ex": 28.6
+},
+{
+"need": {
+"m143": 2
+},
+"ex": 14.3
+},
+{
+"need": {
+"m126": 5
+},
+"ex": 14.3
+},
+{
+"need": {
+"m71": 2
+},
+"ex": 14.3
+},
+{
+"need": {
+"m93": 2
+},
+"ex": 14.3
+},
+{
+"need": {
+"m72": 1
+},
+"ex": 14.3
+},
+{
+"need": {
+"m71": 1
+},
+"ex": 14.3
+},
+{
+"need": {
+"m36": 9,
+"m29": 4
+},
+"ex": 14.3
+},
+{
+"need": {
+"m25": 8,
+"m30": 1
+},
+"ex": 14.3
+},
+{
+"need": {
+"m55": 5,
+"m8": 12
+},
+"ex": 14.3
+},
+{
+"need": {
+"m30": 1,
+"m23": 1
+},
+"ex": 14.3
+},
+{
+"need": {
+"m4": 8,
+"m23": 1
+},
+"ex": 14.3
+},
+{
+"need": {
+"m4": 4,
+"m8": 12
+},
+"ex": 13.2
+},
+{
+"need": {
+"m4": 4,
+"m29": 4
+},
+"ex": 13.2
+},
+{
+"need": {
+"m87": 6
+},
+"ex": 10.0
+},
+{
+"need": {
+"m55": 18
+},
+"ex": 8.0
+},
+{
+"need": {
+"m23": 1
+},
+"ex": 8.0
+},
+{
+"need": {
+"m24": 1
+},
+"ex": 8.0
+},
+{
+"need": {
+"m121": 9,
+"m117": 2
+},
+"ex": 6.5
+},
+{
+"need": {
+"m63": 4,
+"m87": 4
+},
+"ex": 6.5
+},
+{
+"need": {
+"m10": 4,
+"m117": 2
+},
+"ex": 6.0
+},
+{
+"need": {
+"m55": 5,
+"m69": 4
+},
+"ex": 6.0
+},
+{
+"need": {
+"m30": 1
+},
+"ex": 5.5
+},
+{
+"need": {
+"m117": 4
+},
+"ex": 5.0
+},
+{
+"need": {
+"m29": 4,
+"m30": 1
+},
+"ex": 5.0
+},
+{
+"need": {
+"m10": 4,
+"m8": 12
+},
+"ex": 5.0
+},
+{
+"need": {
+"m117": 2,
+"m8": 12
+},
+"ex": 4.0
+},
+{
+"need": {
+"m4": 12
+},
+"ex": 3.5
+},
+{
+"need": {
+"m82": 6
+},
+"ex": 3.5
+},
+{
+"need": {
+"m36": 12
+},
+"ex": 3.0
+},
+{
+"need": {
+"m148": 8,
+"m117": 2
+},
+"ex": 3.0
+}
+]
+}

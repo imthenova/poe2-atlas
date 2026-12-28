@@ -1,0 +1,2001 @@
+{
+ "date": "2026-12-26",
+ "league": "Conquerors of Wraeclast",
+ "div": 358,
+ "chaos": 14.3,
+ "gold_from": 100,
+ "green_from": 14,
+ "small_from": 3,
+ "str_counts": true,
+ "rare": [
+  {
+   "slot": "sceptre",
+   "min": {
+    "minion": 5
+   },
+   "ex": 5370.0
+  },
+  {
+   "slot": "amulet",
+   "min": {
+    "melee": 3,
+    "life": 80
+   },
+   "ex": 1432.0
+  },
+  {
+   "slot": "staff",
+   "min": {
+    "spell": 5
+   },
+   "ex": 1432.0
+  },
+  {
+   "slot": "quiver",
+   "min": {
+    "proj": 1,
+    "aspd": 11,
+    "bowdmg": 30,
+    "fphys": 14
+   },
+   "ex": 1432.0
+  },
+  {
+   "slot": "amulet",
+   "min": {
+    "melee": 3
+   },
+   "ex": 1074.0
+  },
+  {
+   "slot": "gloves",
+   "min": {
+    "crit": 30,
+    "cdmg": 25
+   },
+   "ex": 1074.0
+  },
+  {
+   "slot": "gloves",
+   "min": {
+    "crit": 20,
+    "cdmg": 20
+   },
+   "ex": 1074.0
+  },
+  {
+   "slot": "quiver",
+   "min": {
+    "proj": 1,
+    "aspd": 11,
+    "arrow": 25
+   },
+   "ex": 1074.0
+  },
+  {
+   "slot": "boots",
+   "min": {
+    "ms": 35,
+    "rlife": 100,
+    "str": 31
+   },
+   "ex": 1074.0
+  },
+  {
+   "slot": "bow",
+   "min": {
+    "dps": 500
+   },
+   "ex": 815.1
+  },
+  {
+   "slot": "quiver",
+   "min": {
+    "proj": 1,
+    "aspd": 11,
+    "bowdmg": 30
+   },
+   "ex": 716.0
+  },
+  {
+   "slot": "quiver",
+   "min": {
+    "proj": 1,
+    "aspd": 14,
+    "bowdmg": 36
+   },
+   "ex": 716.0
+  },
+  {
+   "slot": "gloves",
+   "min": {
+    "rlife": 100,
+    "str": 31,
+    "ele": 60
+   },
+   "ex": 679.8
+  },
+  {
+   "slot": "wand",
+   "min": {
+    "sdmg": 80
+   },
+   "ex": 537.0
+  },
+  {
+   "slot": "gloves",
+   "min": {
+    "aspd": 13,
+    "cdmg": 25
+   },
+   "ex": 537.0
+  },
+  {
+   "slot": "wand",
+   "min": {
+    "spell": 4
+   },
+   "ex": 358.0
+  },
+  {
+   "slot": "xbow",
+   "min": {
+    "dps": 700
+   },
+   "ex": 358.0
+  },
+  {
+   "slot": "wand",
+   "min": {
+    "spell": 3,
+    "sdmg": 50
+   },
+   "ex": 358.0
+  },
+  {
+   "slot": "quiver",
+   "min": {
+    "proj": 1,
+    "aspd": 14,
+    "crit": 30
+   },
+   "ex": 358.0
+  },
+  {
+   "slot": "sceptre",
+   "min": {
+    "minion": 4,
+    "spp": 40
+   },
+   "ex": 358.0
+  },
+  {
+   "slot": "belt",
+   "min": {
+    "arline": 312,
+    "rlife": 140,
+    "str": 34,
+    "cold": 31
+   },
+   "ex": 358.0
+  },
+  {
+   "slot": "belt",
+   "min": {
+    "rlife": 120,
+    "str": 31,
+    "ele": 60
+   },
+   "ex": 358.0
+  },
+  {
+   "slot": "boots",
+   "min": {
+    "ms": 30,
+    "rlife": 100,
+    "str": 31,
+    "ele": 30
+   },
+   "ex": 358.0
+  },
+  {
+   "slot": "belt",
+   "min": {
+    "arline": 312,
+    "rlife": 140,
+    "str": 34,
+    "ele": 30
+   },
+   "ex": 358.0
+  },
+  {
+   "slot": "belt",
+   "min": {
+    "life": 100,
+    "ele": 90
+   },
+   "ex": 307.3
+  },
+  {
+   "slot": "amulet",
+   "min": {
+    "spell": 3
+   },
+   "ex": 300.3
+  },
+  {
+   "slot": "amulet",
+   "min": {
+    "proj": 3
+   },
+   "ex": 286.0
+  },
+  {
+   "slot": "amulet",
+   "min": {
+    "proj": 3,
+    "pre": 2
+   },
+   "ex": 286.0
+  },
+  {
+   "slot": "chest",
+   "min": {
+    "es": 800
+   },
+   "ex": 271.7
+  },
+  {
+   "slot": "bow",
+   "min": {
+    "pdps": 400
+   },
+   "ex": 214.5
+  },
+  {
+   "slot": "gloves",
+   "min": {
+    "es": 150,
+    "ele": 60
+   },
+   "ex": 214.5
+  },
+  {
+   "slot": "w2",
+   "min": {
+    "dps": 700
+   },
+   "ex": 214.5
+  },
+  {
+   "slot": "quiver",
+   "min": {
+    "proj": 1,
+    "aspd": 14,
+    "cdmg": 30
+   },
+   "ex": 185.9
+  },
+  {
+   "slot": "w2",
+   "min": {
+    "pdps": 600
+   },
+   "ex": 150.2
+  },
+  {
+   "slot": "gloves",
+   "min": {
+    "melee": 2
+   },
+   "ex": 143.0
+  },
+  {
+   "slot": "ring",
+   "min": {
+    "ele": 120
+   },
+   "ex": 143.0
+  },
+  {
+   "slot": "amulet",
+   "min": {
+    "melee": 2,
+    "life": 80
+   },
+   "ex": 143.0
+  },
+  {
+   "slot": "gloves",
+   "min": {
+    "melee": 2,
+    "life": 80
+   },
+   "ex": 143.0
+  },
+  {
+   "slot": "belt",
+   "min": {
+    "arline": 312,
+    "rlife": 140,
+    "str": 34
+   },
+   "ex": 143.0
+  },
+  {
+   "slot": "belt",
+   "min": {
+    "ele": 90
+   },
+   "ex": 107.2
+  },
+  {
+   "slot": "ring",
+   "min": {
+    "life": 120,
+    "ele": 80
+   },
+   "ex": 71.5
+  },
+  {
+   "slot": "amulet",
+   "min": {
+    "minion": 3
+   },
+   "ex": 71.5
+  },
+  {
+   "slot": "boots",
+   "min": {
+    "ms": 35,
+    "ele": 80
+   },
+   "ex": 71.5
+  },
+  {
+   "slot": "quiver",
+   "min": {
+    "proj": 1,
+    "aspd": 11,
+    "crit": 25
+   },
+   "ex": 71.5
+  },
+  {
+   "slot": "belt",
+   "min": {
+    "ele": 60,
+    "chaos": 20
+   },
+   "ex": 71.5
+  },
+  {
+   "slot": "quiver",
+   "min": {
+    "proj": 1,
+    "aspd": 11,
+    "fphys": 14
+   },
+   "ex": 65.8
+  },
+  {
+   "slot": "boots",
+   "min": {
+    "ms": 30,
+    "str": 31,
+    "ele": 60
+   },
+   "ex": 65.8
+  },
+  {
+   "slot": "boots",
+   "min": {
+    "ms": 30,
+    "rlife": 100,
+    "str": 31
+   },
+   "ex": 64.3
+  },
+  {
+   "slot": "amulet",
+   "min": {
+    "melee": 2,
+    "ele": 25
+   },
+   "ex": 58.6
+  },
+  {
+   "slot": "ring",
+   "min": {
+    "ele": 80,
+    "chaos": 20
+   },
+   "ex": 57.2
+  },
+  {
+   "slot": "boots",
+   "min": {
+    "es": 150,
+    "ms": 35,
+    "ele": 60
+   },
+   "ex": 57.2
+  },
+  {
+   "slot": "boots",
+   "min": {
+    "ms": 30,
+    "life": 100,
+    "ele": 80
+   },
+   "ex": 50.1
+  },
+  {
+   "slot": "quiver",
+   "min": {
+    "proj": 1,
+    "aspd": 8,
+    "crit": 20
+   },
+   "ex": 46.5
+  },
+  {
+   "slot": "ring",
+   "min": {
+    "ele": 100
+   },
+   "ex": 42.9
+  },
+  {
+   "slot": "boots",
+   "min": {
+    "ms": 35,
+    "life": 80,
+    "ele": 50
+   },
+   "ex": 42.9
+  },
+  {
+   "slot": "boots",
+   "min": {
+    "ms": 30,
+    "ele": 60,
+    "chaos": 20
+   },
+   "ex": 42.9
+  },
+  {
+   "slot": "gloves",
+   "min": {
+    "cdmg": 25
+   },
+   "ex": 42.9
+  },
+  {
+   "slot": "ring",
+   "min": {
+    "fphys": 12,
+    "life": 80,
+    "ele": 60
+   },
+   "ex": 42.9
+  },
+  {
+   "slot": "quiver",
+   "min": {
+    "proj": 1,
+    "aspd": 11,
+    "cdmg": 25
+   },
+   "ex": 42.9
+  },
+  {
+   "slot": "sceptre",
+   "min": {
+    "minion": 4,
+    "ally": 60
+   },
+   "ex": 35.8
+  },
+  {
+   "slot": "boots",
+   "min": {
+    "ms": 30,
+    "ele": 80
+   },
+   "ex": 28.6
+  },
+  {
+   "slot": "staff",
+   "min": {
+    "spell": 4
+   },
+   "ex": 28.6
+  },
+  {
+   "slot": "trap",
+   "min": {
+    "dps": 700
+   },
+   "ex": 28.6
+  },
+  {
+   "slot": "quiver",
+   "min": {
+    "proj": 1,
+    "aspd": 8,
+    "cdmg": 20
+   },
+   "ex": 28.6
+  },
+  {
+   "slot": "belt",
+   "min": {
+    "rlife": 140,
+    "str": 34,
+    "ele": 30
+   },
+   "ex": 28.6
+  },
+  {
+   "slot": "belt",
+   "min": {
+    "rlife": 100,
+    "chaos": 20,
+    "ele": 30
+   },
+   "ex": 28.6
+  },
+  {
+   "slot": "belt",
+   "min": {
+    "rlife": 100,
+    "str": 25,
+    "ele": 60
+   },
+   "ex": 28.6
+  },
+  {
+   "slot": "ring",
+   "min": {
+    "rlife": 80,
+    "str": 31,
+    "ele": 60
+   },
+   "ex": 28.6
+  },
+  {
+   "slot": "ring",
+   "min": {
+    "ele": 60,
+    "chaos": 20
+   },
+   "ex": 24.3
+  },
+  {
+   "slot": "ring",
+   "min": {
+    "life": 100,
+    "ele": 60
+   },
+   "ex": 24.0
+  },
+  {
+   "slot": "trap",
+   "min": {
+    "pdps": 500
+   },
+   "ex": 22.5
+  },
+  {
+   "slot": "focus",
+   "min": {
+    "spell": 1
+   },
+   "ex": 21.5
+  },
+  {
+   "slot": "ring",
+   "min": {
+    "ffire": 15,
+    "fphys": 7,
+    "ele": 67,
+    "chaos": 11
+   },
+   "ex": 21.5
+  },
+  {
+   "slot": "amulet",
+   "min": {
+    "melee": 2
+   },
+   "ex": 14.3
+  },
+  {
+   "slot": "belt",
+   "min": {
+    "life": 120,
+    "ele": 60
+   },
+   "ex": 14.3
+  },
+  {
+   "slot": "boots",
+   "min": {
+    "ms": 35
+   },
+   "ex": 14.3
+  },
+  {
+   "slot": "boots",
+   "min": {
+    "ms": 30,
+    "life": 80,
+    "ele": 50
+   },
+   "ex": 14.3
+  },
+  {
+   "slot": "w2",
+   "min": {
+    "pdps": 500
+   },
+   "ex": 14.3
+  },
+  {
+   "slot": "w1",
+   "min": {
+    "pdps": 400
+   },
+   "ex": 14.3
+  },
+  {
+   "slot": "ring",
+   "min": {
+    "life": 80,
+    "ele": 60
+   },
+   "ex": 14.3
+  },
+  {
+   "slot": "ring",
+   "min": {
+    "ele": 80
+   },
+   "ex": 14.3
+  },
+  {
+   "slot": "ring",
+   "min": {
+    "rar": 20,
+    "life": 80,
+    "ele": 40
+   },
+   "ex": 14.3
+  },
+  {
+   "slot": "belt",
+   "min": {
+    "life": 150,
+    "ele": 60
+   },
+   "ex": 14.3
+  },
+  {
+   "slot": "belt",
+   "min": {
+    "life": 100,
+    "ele": 60
+   },
+   "ex": 14.3
+  },
+  {
+   "slot": "gloves",
+   "min": {
+    "life": 80,
+    "ele": 80
+   },
+   "ex": 14.3
+  },
+  {
+   "slot": "gloves",
+   "min": {
+    "life": 120,
+    "ele": 80
+   },
+   "ex": 14.3
+  },
+  {
+   "slot": "chest",
+   "min": {
+    "es": 600
+   },
+   "ex": 14.3
+  },
+  {
+   "slot": "helmet",
+   "min": {
+    "es": 300
+   },
+   "ex": 14.3
+  },
+  {
+   "slot": "bow",
+   "min": {
+    "pdps": 300
+   },
+   "ex": 14.3
+  },
+  {
+   "slot": "gloves",
+   "min": {
+    "life": 100,
+    "ele": 40,
+    "chaos": 20
+   },
+   "ex": 14.3
+  },
+  {
+   "slot": "amulet",
+   "min": {
+    "crit": 30,
+    "cdmg": 30
+   },
+   "ex": 14.3
+  },
+  {
+   "slot": "ring",
+   "min": {
+    "ele": 67,
+    "chaos": 11
+   },
+   "ex": 14.3
+  },
+  {
+   "slot": "ring",
+   "min": {
+    "fphys": 17,
+    "ele": 80
+   },
+   "ex": 14.3
+  },
+  {
+   "slot": "amulet",
+   "min": {
+    "melee": 2,
+    "pre": 2
+   },
+   "ex": 14.3
+  },
+  {
+   "slot": "amulet",
+   "min": {
+    "proj": 2,
+    "ele": 25
+   },
+   "ex": 14.3
+  },
+  {
+   "slot": "amulet",
+   "min": {
+    "spell": 2,
+    "ele": 30
+   },
+   "ex": 14.3
+  },
+  {
+   "slot": "quiver",
+   "min": {
+    "proj": 1,
+    "aspd": 14
+   },
+   "ex": 14.3
+  },
+  {
+   "slot": "quiver",
+   "min": {
+    "proj": 1,
+    "bowdmg": 30
+   },
+   "ex": 14.3
+  },
+  {
+   "slot": "quiver",
+   "min": {
+    "aspd": 11,
+    "crit": 30,
+    "cdmg": 30
+   },
+   "ex": 14.3
+  },
+  {
+   "slot": "belt",
+   "min": {
+    "rlife": 140,
+    "str": 34,
+    "reg": 18
+   },
+   "ex": 14.3
+  },
+  {
+   "slot": "belt",
+   "min": {
+    "arline": 312,
+    "rlife": 120,
+    "ele": 60
+   },
+   "ex": 14.3
+  },
+  {
+   "slot": "belt",
+   "min": {
+    "rlife": 140,
+    "str": 31,
+    "ele": 30
+   },
+   "ex": 14.3
+  },
+  {
+   "slot": "belt",
+   "min": {
+    "rlife": 100,
+    "str": 31,
+    "ele": 40
+   },
+   "ex": 14.3
+  },
+  {
+   "slot": "belt",
+   "min": {
+    "arline": 250,
+    "rlife": 120,
+    "str": 31,
+    "ele": 30
+   },
+   "ex": 14.3
+  },
+  {
+   "slot": "gloves",
+   "min": {
+    "rlife": 80,
+    "str": 25,
+    "ele": 40
+   },
+   "ex": 14.3
+  },
+  {
+   "slot": "w1",
+   "min": {
+    "melee": 4
+   },
+   "ex": 13.2
+  },
+  {
+   "slot": "sceptre",
+   "min": {
+    "minion": 4
+   },
+   "ex": 13.2
+  },
+  {
+   "slot": "sceptre",
+   "min": {
+    "minion": 3,
+    "spp": 40
+   },
+   "ex": 12.2
+  },
+  {
+   "slot": "belt",
+   "min": {
+    "str": 34,
+    "ele": 60
+   },
+   "ex": 12.2
+  },
+  {
+   "slot": "belt",
+   "min": {
+    "arline": 312,
+    "rlife": 120,
+    "str": 31
+   },
+   "ex": 12.2
+  },
+  {
+   "slot": "gloves",
+   "min": {
+    "rlife": 100,
+    "str": 31,
+    "ele": 30
+   },
+   "ex": 11.0
+  },
+  {
+   "slot": "ring",
+   "min": {
+    "fphys": 17,
+    "ele": 60
+   },
+   "ex": 10.5
+  },
+  {
+   "slot": "xbow",
+   "min": {
+    "pdps": 500
+   },
+   "ex": 10.0
+  },
+  {
+   "slot": "ring",
+   "min": {
+    "fphys": 7,
+    "ele": 60,
+    "chaos": 10
+   },
+   "ex": 10.0
+  },
+  {
+   "slot": "quiver",
+   "min": {
+    "proj": 1,
+    "aspd": 11
+   },
+   "ex": 10.0
+  },
+  {
+   "slot": "belt",
+   "min": {
+    "rlife": 100,
+    "chaos": 20
+   },
+   "ex": 10.0
+  },
+  {
+   "slot": "chest",
+   "min": {
+    "ar": 2000
+   },
+   "ex": 9.5
+  },
+  {
+   "slot": "belt",
+   "min": {
+    "life": 100,
+    "ele": 40
+   },
+   "ex": 9.0
+  },
+  {
+   "slot": "belt",
+   "min": {
+    "rlife": 140,
+    "str": 34
+   },
+   "ex": 8.5
+  },
+  {
+   "slot": "ring",
+   "min": {
+    "ele": 60,
+    "chaos": 10
+   },
+   "ex": 8.0
+  },
+  {
+   "slot": "ring",
+   "min": {
+    "fphys": 7,
+    "ffire": 15,
+    "ele": 60
+   },
+   "ex": 7.0
+  },
+  {
+   "slot": "ring",
+   "min": {
+    "fphys": 12,
+    "ele": 60
+   },
+   "ex": 6.0
+  },
+  {
+   "slot": "amulet",
+   "min": {
+    "spirit": 40
+   },
+   "ex": 5.5
+  },
+  {
+   "slot": "gloves",
+   "min": {
+    "life": 140,
+    "crit": 30,
+    "pre": 2
+   },
+   "ex": 5.5
+  },
+  {
+   "slot": "belt",
+   "min": {
+    "rlife": 120,
+    "str": 31,
+    "ele": 30
+   },
+   "ex": 5.5
+  },
+  {
+   "slot": "amulet",
+   "min": {
+    "life": 100,
+    "ele": 60
+   },
+   "ex": 5.0
+  },
+  {
+   "slot": "gloves",
+   "min": {
+    "life": 100,
+    "ele": 60
+   },
+   "ex": 5.0
+  },
+  {
+   "slot": "amulet",
+   "min": {
+    "life": 120,
+    "ele": 80
+   },
+   "ex": 5.0
+  },
+  {
+   "slot": "w1",
+   "min": {
+    "dps": 450
+   },
+   "ex": 5.0
+  },
+  {
+   "slot": "helmet",
+   "min": {
+    "life": 100,
+    "ele": 60,
+    "chaos": 20
+   },
+   "ex": 5.0
+  },
+  {
+   "slot": "bow",
+   "min": {
+    "proj": 4
+   },
+   "ex": 5.0
+  },
+  {
+   "slot": "gloves",
+   "min": {
+    "aspd": 13,
+    "crit": 30
+   },
+   "ex": 5.0
+  },
+  {
+   "slot": "ring",
+   "min": {
+    "fphys": 17,
+    "ffire": 25
+   },
+   "ex": 5.0
+  },
+  {
+   "slot": "amulet",
+   "min": {
+    "proj": 2,
+    "pre": 2
+   },
+   "ex": 5.0
+  },
+  {
+   "slot": "amulet",
+   "min": {
+    "proj": 2
+   },
+   "ex": 5.0
+  },
+  {
+   "slot": "amulet",
+   "min": {
+    "minion": 2
+   },
+   "ex": 5.0
+  },
+  {
+   "slot": "amulet",
+   "min": {
+    "proj": 2,
+    "cdmg": 25
+   },
+   "ex": 5.0
+  },
+  {
+   "slot": "trap",
+   "min": {
+    "atk": 3
+   },
+   "ex": 5.0
+  },
+  {
+   "slot": "amulet",
+   "min": {
+    "minion": 2,
+    "ele": 25
+   },
+   "ex": 5.0
+  },
+  {
+   "slot": "sceptre",
+   "min": {
+    "spp": 60
+   },
+   "ex": 5.0
+  },
+  {
+   "slot": "belt",
+   "min": {
+    "arline": 312,
+    "str": 34,
+    "ele": 30
+   },
+   "ex": 5.0
+  },
+  {
+   "slot": "belt",
+   "min": {
+    "arline": 312,
+    "rlife": 140,
+    "ele": 30
+   },
+   "ex": 5.0
+  },
+  {
+   "slot": "ring",
+   "min": {
+    "rlife": 80,
+    "str": 31,
+    "ele": 30
+   },
+   "ex": 4.8
+  },
+  {
+   "slot": "ring",
+   "min": {
+    "life": 60,
+    "ele": 40
+   },
+   "ex": 4.5
+  },
+  {
+   "slot": "ring",
+   "min": {
+    "rar": 15,
+    "ele": 60
+   },
+   "ex": 4.0
+  },
+  {
+   "slot": "chest",
+   "min": {
+    "life": 120,
+    "ele": 100
+   },
+   "ex": 4.0
+  },
+  {
+   "slot": "ring",
+   "min": {
+    "ele": 60
+   },
+   "ex": 4.0
+  },
+  {
+   "slot": "ring",
+   "min": {
+    "fphys": 17,
+    "life": 80
+   },
+   "ex": 4.0
+  },
+  {
+   "slot": "amulet",
+   "min": {
+    "spell": 2,
+    "pre": 2
+   },
+   "ex": 4.0
+  },
+  {
+   "slot": "amulet",
+   "min": {
+    "spell": 2
+   },
+   "ex": 4.0
+  },
+  {
+   "slot": "helmet",
+   "min": {
+    "life": 100,
+    "ele": 80
+   },
+   "ex": 3.5
+  },
+  {
+   "slot": "belt",
+   "min": {
+    "chaos": 24
+   },
+   "ex": 3.5
+  },
+  {
+   "slot": "helmet",
+   "min": {
+    "rlife": 100,
+    "str": 31,
+    "ele": 60
+   },
+   "ex": 3.5
+  },
+  {
+   "slot": "helmet",
+   "min": {
+    "ele": 100
+   },
+   "ex": 3.0
+  },
+  {
+   "slot": "helmet",
+   "min": {
+    "es": 250,
+    "ele": 60
+   },
+   "ex": 3.0
+  },
+  {
+   "slot": "sceptre",
+   "min": {
+    "spp": 50
+   },
+   "ex": 3.0
+  },
+  {
+   "slot": "boots",
+   "min": {
+    "ms": 30,
+    "rlife": 80,
+    "str": 25
+   },
+   "ex": 3.0
+  },
+  {
+   "slot": "chest",
+   "min": {
+    "life": 120,
+    "ele": 60,
+    "chaos": 20
+   },
+   "ex": 2.5
+  },
+  {
+   "slot": "ring",
+   "min": {
+    "fphys": 17
+   },
+   "ex": 2.5
+  },
+  {
+   "slot": "w2",
+   "min": {
+    "pdps": 400
+   },
+   "ex": 2.0
+  },
+  {
+   "slot": "wand",
+   "min": {
+    "spell": 3
+   },
+   "ex": 2.0
+  },
+  {
+   "slot": "ring",
+   "min": {
+    "ffire": 31
+   },
+   "ex": 2.0
+  },
+  {
+   "slot": "ring",
+   "min": {
+    "flight": 30
+   },
+   "ex": 2.0
+  },
+  {
+   "slot": "ring",
+   "min": {
+    "fcold": 26
+   },
+   "ex": 2.0
+  },
+  {
+   "slot": "quiver",
+   "min": {
+    "bowdmg": 30,
+    "fphys": 14,
+    "flight": 22
+   },
+   "ex": 2.0
+  },
+  {
+   "slot": "belt",
+   "min": {
+    "rlife": 120,
+    "str": 31
+   },
+   "ex": 2.0
+  },
+  {
+   "slot": "gloves",
+   "min": {
+    "rlife": 100,
+    "str": 31
+   },
+   "ex": 2.0
+  },
+  {
+   "slot": "helmet",
+   "min": {
+    "life": 100,
+    "ele": 60
+   },
+   "ex": 1.5
+  },
+  {
+   "slot": "helmet",
+   "min": {
+    "life": 150,
+    "ele": 60
+   },
+   "ex": 1.5
+  },
+  {
+   "slot": "w2",
+   "min": {
+    "melee": 5
+   },
+   "ex": 1.5
+  },
+  {
+   "slot": "belt",
+   "min": {
+    "arline": 312,
+    "rlife": 140
+   },
+   "ex": 1.5
+  },
+  {
+   "slot": "ring",
+   "min": {
+    "rar": 15,
+    "life": 80
+   },
+   "ex": 1.0
+  },
+  {
+   "slot": "ring",
+   "min": {
+    "rar": 15
+   },
+   "ex": 1.0
+  },
+  {
+   "slot": "gloves",
+   "min": {
+    "aspd": 13,
+    "life": 80
+   },
+   "ex": 1.0
+  },
+  {
+   "slot": "helmet",
+   "min": {
+    "rar": 15,
+    "life": 80
+   },
+   "ex": 1.0
+  },
+  {
+   "slot": "chest",
+   "min": {
+    "life": 120,
+    "ele": 60
+   },
+   "ex": 1.0
+  },
+  {
+   "slot": "chest",
+   "min": {
+    "spirit": 50,
+    "life": 100
+   },
+   "ex": 1.0
+  },
+  {
+   "slot": "w1",
+   "min": {
+    "pdps": 300
+   },
+   "ex": 1.0
+  },
+  {
+   "slot": "amulet",
+   "min": {
+    "cdmg": 35
+   },
+   "ex": 1.0
+  },
+  {
+   "slot": "belt",
+   "min": {
+    "life": 150
+   },
+   "ex": 1.0
+  },
+  {
+   "slot": "chest",
+   "min": {
+    "life": 180,
+    "ele": 60
+   },
+   "ex": 1.0
+  },
+  {
+   "slot": "shield",
+   "min": {
+    "life": 100,
+    "ele": 60
+   },
+   "ex": 1.0
+  },
+  {
+   "slot": "chest",
+   "min": {
+    "ev": 1500
+   },
+   "ex": 1.0
+  },
+  {
+   "slot": "chest",
+   "min": {
+    "es": 500,
+    "life": 100
+   },
+   "ex": 1.0
+  },
+  {
+   "slot": "boots",
+   "min": {
+    "es": 150,
+    "ms": 30
+   },
+   "ex": 1.0
+  },
+  {
+   "slot": "shield",
+   "min": {
+    "es": 300
+   },
+   "ex": 1.0
+  },
+  {
+   "slot": "focus",
+   "min": {
+    "es": 200
+   },
+   "ex": 1.0
+  },
+  {
+   "slot": "boots",
+   "min": {
+    "ms": 30,
+    "life": 100
+   },
+   "ex": 1.0
+  },
+  {
+   "slot": "wand",
+   "min": {
+    "sdmg": 60
+   },
+   "ex": 1.0
+  },
+  {
+   "slot": "staff",
+   "min": {
+    "sdmg": 100
+   },
+   "ex": 1.0
+  },
+  {
+   "slot": "xbow",
+   "min": {
+    "proj": 5
+   },
+   "ex": 1.0
+  },
+  {
+   "slot": "gloves",
+   "min": {
+    "life": 140,
+    "crit": 30
+   },
+   "ex": 1.0
+  },
+  {
+   "slot": "gloves",
+   "min": {
+    "life": 100,
+    "crit": 25
+   },
+   "ex": 1.0
+  },
+  {
+   "slot": "amulet",
+   "min": {
+    "crit": 30
+   },
+   "ex": 1.0
+  },
+  {
+   "slot": "trap",
+   "min": {
+    "dps": 500
+   },
+   "ex": 1.0
+  },
+  {
+   "slot": "trap",
+   "min": {
+    "pdps": 400
+   },
+   "ex": 1.0
+  },
+  {
+   "slot": "quiver",
+   "min": {
+    "proj": 1
+   },
+   "ex": 1.0
+  },
+  {
+   "slot": "quiver",
+   "min": {
+    "aspd": 14
+   },
+   "ex": 1.0
+  },
+  {
+   "slot": "quiver",
+   "min": {
+    "bowdmg": 41
+   },
+   "ex": 1.0
+  },
+  {
+   "slot": "sceptre",
+   "min": {
+    "minion": 3
+   },
+   "ex": 1.0
+  }
+ ],
+ "magic": [
+  {
+   "slot": "staff",
+   "min": {
+    "spell": 4
+   },
+   "ex": 2148.0
+  },
+  {
+   "slot": "focus",
+   "min": {
+    "spell": 1
+   },
+   "ex": 358.0
+  },
+  {
+   "slot": "amulet",
+   "min": {
+    "melee": 3
+   },
+   "ex": 2506.0
+  },
+  {
+   "slot": "amulet",
+   "min": {
+    "spell": 3
+   },
+   "ex": 1074.0
+  },
+  {
+   "slot": "amulet",
+   "min": {
+    "minion": 3
+   },
+   "ex": 71.5
+  },
+  {
+   "slot": "amulet",
+   "min": {
+    "proj": 3
+   },
+   "ex": 1074.0
+  },
+  {
+   "slot": "gloves",
+   "min": {
+    "melee": 2
+   },
+   "ex": 250.3
+  },
+  {
+   "slot": "boots",
+   "min": {
+    "ms": 35
+   },
+   "ex": 14.3
+  },
+  {
+   "slot": "w2",
+   "min": {
+    "physpc": 170
+   },
+   "ex": 143.0
+  },
+  {
+   "slot": "w1",
+   "min": {
+    "physpc": 170
+   },
+   "ex": 135.9
+  },
+  {
+   "slot": "bow",
+   "min": {
+    "physpc": 170
+   },
+   "ex": 2864.0
+  },
+  {
+   "slot": "trap",
+   "min": {
+    "physpc": 170
+   },
+   "ex": 716.0
+  },
+  {
+   "slot": "quiver",
+   "min": {
+    "proj": 1,
+    "bowdmg": 30
+   },
+   "ex": 14.3
+  },
+  {
+   "slot": "sceptre",
+   "min": {
+    "minion": 4
+   },
+   "ex": 75.8
+  },
+  {
+   "slot": "sceptre",
+   "min": {
+    "spp": 60
+   },
+   "ex": 17.1
+  }
+ ],
+ "white": [
+  {
+   "name": "日耀項|SolarAmulet",
+   "ex": 100,
+   "note": "物品等级 82 以上，精魂不限",
+   "ilvl": 82
+  },
+  {
+   "name": "日耀項|SolarAmulet",
+   "ex": 28,
+   "note": "精魂 15",
+   "spirit": 15
+  },
+  {
+   "name": "日耀項|SolarAmulet",
+   "ex": 10,
+   "note": "精魂 14",
+   "spirit": 14
+  },
+  {
+   "name": "日耀項|SolarAmulet",
+   "ex": 4,
+   "note": "精魂 11–13",
+   "spirit": 11
+  },
+  {
+   "name": "日耀項|SolarAmulet",
+   "ex": 3,
+   "note": ""
+  },
+  {
+   "name": "帝金護身符|GoldAmulet",
+   "ex": 34,
+   "note": ""
+  },
+  {
+   "name": "重革腰帶|HeavyBelt",
+   "ex": 14,
+   "note": "3 个瓦尔宝珠左右"
+  },
+  {
+   "name": "實用腰帶|UtilityBelt",
+   "ex": 14,
+   "note": "3 个瓦尔宝珠左右"
+  },
+  {
+   "name": "金光戒指",
+   "ex": 200,
+   "note": "物品等级 82 以上",
+   "ilvl": 82
+  },
+  {
+   "name": "金光戒指",
+   "ex": 2,
+   "note": "物品等级 79–81",
+   "ilvl": 79
+  },
+  {
+   "name": "黃金護符",
+   "ex": 3,
+   "note": ""
+  },
+  {
+   "name": "紅玉護符",
+   "ex": 5,
+   "note": ""
+  },
+  {
+   "name": "箭袋|.uiver",
+   "ex": 3,
+   "note": "物品等级 82 以上",
+   "ilvl": 82
+  }
+ ],
+ "way": {
+  "unid": 3,
+  "jackpot": 430,
+  "normal": 14,
+  "magic": 4.6,
+  "plain": 2,
+  "rules": [
+   {
+    "min": {
+     "mr": 80
+    },
+    "ex": 540.0
+   },
+   {
+    "min": {
+     "mr": 70
+    },
+    "ex": 443.3
+   },
+   {
+    "min": {
+     "mr": 65
+    },
+    "ex": 28.6
+   },
+   {
+    "min": {
+     "mr": 60
+    },
+    "ex": 10.0
+   },
+   {
+    "min": {
+     "eff": 60
+    },
+    "ex": 514.8
+   },
+   {
+    "min": {
+     "eff": 50
+    },
+    "ex": 271.7
+   },
+   {
+    "min": {
+     "eff": 45
+    },
+    "ex": 71.5
+   },
+   {
+    "min": {
+     "eff": 40
+    },
+    "ex": 14.3
+   },
+   {
+    "min": {
+     "eff": 40,
+     "mr": 30
+    },
+    "ex": 214.5
+   },
+   {
+    "min": {
+     "eff": 40,
+     "iir": 30
+    },
+    "ex": 100.1
+   },
+   {
+    "min": {
+     "eff": 30,
+     "mr": 40
+    },
+    "ex": 71.5
+   },
+   {
+    "min": {
+     "eff": 30,
+     "iir": 40
+    },
+    "ex": 71.5
+   },
+   {
+    "min": {
+     "eff": 30,
+     "pack": 30
+    },
+    "ex": 71.5
+   },
+   {
+    "min": {
+     "mr": 60,
+     "pack": 20
+    },
+    "ex": 85.8
+   },
+   {
+    "min": {
+     "eff": 50,
+     "mr": 30
+    },
+    "ex": 886.6
+   },
+   {
+    "min": {
+     "eff": 50,
+     "pack": 20
+    },
+    "ex": 457.6
+   },
+   {
+    "min": {
+     "eff": 50,
+     "iir": 20
+    },
+    "ex": 328.9
+   },
+   {
+    "min": {
+     "mr": 70,
+     "eff": 13
+    },
+    "ex": 514.8
+   },
+   {
+    "min": {
+     "iir": 90
+    },
+    "ex": 1215.5
+   },
+   {
+    "min": {
+     "iir": 85
+    },
+    "ex": 286.0
+   },
+   {
+    "min": {
+     "iir": 80
+    },
+    "ex": 214.5
+   },
+   {
+    "min": {
+     "iir": 75
+    },
+    "ex": 85.8
+   },
+   {
+    "min": {
+     "iir": 70
+    },
+    "ex": 57.2
+   },
+   {
+    "min": {
+     "iir": 65
+    },
+    "ex": 28.6
+   },
+   {
+    "min": {
+     "iir": 70,
+     "mr": 40
+    },
+    "ex": 214.5
+   },
+   {
+    "min": {
+     "pack": 50
+    },
+    "ex": 286.0
+   },
+   {
+    "min": {
+     "pack": 45
+    },
+    "ex": 114.4
+   },
+   {
+    "min": {
+     "pack": 40
+    },
+    "ex": 71.5
+   },
+   {
+    "min": {
+     "pack": 35
+    },
+    "ex": 14.3
+   },
+   {
+    "min": {
+     "drop": 155
+    },
+    "ex": 271.7
+   },
+   {
+    "min": {
+     "drop": 150
+    },
+    "ex": 257.4
+   },
+   {
+    "min": {
+     "drop": 145
+    },
+    "ex": 143.0
+   },
+   {
+    "min": {
+     "drop": 140
+    },
+    "ex": 85.8
+   }
+  ]
+ }
+}

@@ -1,0 +1,4 @@
+__pycache__/
+# written by the overlay on each computer: its settings and the last screenshot
+gear-check/settings.json
+gear-check/last.jpg
