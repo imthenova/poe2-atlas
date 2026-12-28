@@ -1,5 +1,5 @@
 # POE2 輿圖與探險攻略
 
-單一網頁：核心樹、探險天賦、傳聞排序、大型探險打法、裂痕攻略、裂痕天賦、征服者佈陣。
+單一網頁：我的角色（裝備、天賦、技能、PoB 代碼）、核心樹、探險天賦、傳聞排序、大型探險打法、裂痕攻略、裂痕天賦、征服者佈陣。
 
-資料來源：MetaBot、流亡2編年史、ConquestCapped、poexile.com、poe.ninja；裂痕攻略的完整來源列在頁面底部。非官方，與 Grinding Gear Games 無關。
+資料來源：Path of Building、MetaBot、流亡2編年史、ConquestCapped、poexile.com、poe.ninja；裂痕攻略的完整來源列在頁面底部。非官方，與 Grinding Gear Games 無關。
