@@ -8,3 +8,5 @@
 
 - [`filter/`](filter/)：掉落過濾器
 - [`gear-check/`](gear-check/)：裝備判斷覆蓋層，按兩下 `.bat` 啟動
+- [`jewel-flip/`](jewel-flip/)：珠寶倒賣筆記、液態情緒對照表、集市搜尋
+- [`build-lab/`](build-lab/)：用 Path of Building 試算角色，附洗點清單
