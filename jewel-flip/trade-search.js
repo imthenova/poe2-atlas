@@ -17,9 +17,18 @@
   setTimeout(() => { location.href = 'https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/' + code; }, 300);
 }
 
-// 2. Wait about 8 seconds, then read the rows. Returns an array, because one long string is cut at 1,000 characters.
+// 2. Wait about 8 seconds, then read the rows. "[C]" marks a mod that is already crafted: such a jewel cannot be crafted again.
+//    (explicit.stat_ filters also match crafted mods, so check this before you buy a base.)
 {
-  const t = document.body.innerText, i = Math.max(t.indexOf('Showing'), t.indexOf('No results'));
-  (i < 0 ? t.slice(0, 300) : t.slice(i)).split('Ignore Player').slice(0, 12).map(s =>
-    s.replace(/Asking Price:|Travel to Hideout|Fee:\s*[\d,]+|\d+×[A-Za-z]+ Orb/g, '').replace(/\n\s*/g, ' / ').replace(/increased /g, '').slice(0, 330));
+  const page = document.body.innerText;
+  const head = (page.match(/Showing[^\n]*|No results[^\n]*/) || [document.title])[0];
+  const rows = [...document.querySelectorAll('.item-popup__content')].slice(0, 12).map(p => {
+    let r = p;
+    while (r.parentElement && !/listed /.test(r.innerText)) r = r.parentElement;
+    const t = r.innerText, find = re => (t.match(re) || [])[1] || '';
+    const mods = [...p.querySelectorAll('.item-mod')].map(e =>
+      (/crafted/.test(e.className) ? '[C]' : '') + e.innerText.replace(/\s+/g, ' ').replace('increased ', ''));
+    return [t.trim().split('\n')[0], mods.join('; '), find(/~(?:b\/o|price) ([^\n]+)/), find(/listed ([^\n]+)/)].join(' | ').slice(0, 330);
+  });
+  [head, ...rows];
 }
