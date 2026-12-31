@@ -11,6 +11,7 @@
 - 防禦差在閃避和偏轉：我幾乎沒有，他們有 65% 和 73%。生命差不多。
 - 還缺：Wind Dancer、Berserk、Heart of the Well、Atalui's Bloodletting、Heft、帶偏轉的鞋子。
 - 模擬裡，Morior Invictus + Wind Dancer 讓 EHP +30%；再加天賦草案和新鞋子是 +131%，DPS 不變。
+- 武器先換符文（約 2 混沌，對頭目 +16.1%），換劍放最後：16 神聖的劍在換好符文之後只再多約 9%。
 
 ## 跟誰比
 
@@ -26,7 +27,7 @@ poe.ninja，聯盟 Conquerors of Wraeclast，2026-12-31 讀取。Master at Arms 
 
 | 部位 | 強者 | 我 | 判斷 |
 |---|---|---|---|
-| 武器 | 雙持雙手劍 80% | 一樣 | 主流 |
+| 武器 | 雙持雙手劍 80% | 一樣 | 主流（底子見[換劍](#換劍)） |
 | 胸甲 | Morior Invictus 79%、稀有 15%、Pragmatism 4% | 稀有 Abyssal Cuirass（純護甲） | **不是主流，差距最大** |
 | 頭盔 | Decree of Acuity 42%、稀有 26%、Constricting Command 19%、Blood Price 12% | 稀有 Masked Greathelm（純護甲，帶稀有度） | 常見，但不是最常見 |
 | 手套 | 稀有是常態（153 人那組 98%，1,885 人沒讀）；前 41 有 35 個帶近戰技能等級 | 稀有，近戰等級 +2 | 主流 |
@@ -79,7 +80,7 @@ poe.ninja，聯盟 Conquerors of Wraeclast，2026-12-31 讀取。Master at Arms 
 | | DPS | EHP | 稀有度 |
 |---|---|---|---|
 | 只換 Constricting Command | +10% | -26% | 99 → 65 |
-| 只換 Decree of Acuity | 沒記錄 | -11% | 99 → 65 |
+| 只換 Decree of Acuity | 不變 | -11% | 99 → 65 |
 
 先有 Morior Invictus + Wind Dancer，再換 Decree of Acuity，EHP 是 27,978，但稀有度和抗性還是比較低。
 
@@ -100,6 +101,26 @@ EHP 不變。兩個都換，每次施放的生命消耗從 250 變 300。寶石�
 - 副手：Fenumus' Rune of Agony + Farrul's Rune of the Hunt
 
 對頭目 +16.1%，對一般怪 +9.7%，總共約 2.1 混沌。Hunt 只對稀有和傳奇敵人有效。每種符文一個角色只能用一個。
+
+### 換劍
+
+**先換符文，再考慮換劍。** 2026-12-31 集市上的五把，都是換掉主手 Viper Bane，對 Pinnacle 頭目。
+
+| 劍 | 底子 | 物理 DPS | 價格 | 只換劍 | 換好符文後再換劍，多出 | 差多少屬性 |
+|---|---|---|---|---|---|---|
+| **Hate Beak** | Holy Longsword | 677.5 | 16 神聖 | +11.5% | **+9.2%** | 不差，能直接穿 |
+| Viper Barb | Khanda | 673.2 | 15 神聖 | +15.0% | +9.0% | 23 力量、17 敏捷 |
+| Oblivion Edge | Flamberge | 626.25 | 10 神聖 | +3.5% | +3.3% | 不差，能直接穿 |
+| Behemoth Song | Greatsword | 691.5 | 22 神聖 | +9.4% | +9.5% | 56 力量 |
+| Soul Thirst（已腐化） | Holy Longsword | 753.75 | 28 神聖 | +12.2% | +10.4% | 11 力量 |
+
+- 屬性不夠的，DPS 是假設補齊之後算的。
+- 「換好符文」是上一節那三顆：Sky 在新劍上，Agony 和 Hunt 在副手。Soul Thirst 保留它自己的兩顆物理符文，所以沒有 Sky。
+- **Viper Barb 只換劍時看起來最好，是因為它本來就插著 Agony。** 同一種符文一個角色只能用一個，自己先插了 Agony，它的優勢就沒了。
+- 要換的話選 Hate Beak。我估它值 16–22 神聖，這是看約 100 個掛單價估的，不是成交價。
+- 換上 Hate Beak 加三顆符文，合計 61,212，比現在 +26.8%。
+- 價格是當天的掛單，很可能已經賣掉或改價。
+- **底子：** poe.ninja 上 DPS 前 100 名的 Eviscerate（不是上面那 1,885 人），主手 Greatsword 65 個、Holy Longsword 21 個；副手 Greatsword 63 個、Holy Longsword 19 個。我的主手是 Greatsword，和主流一樣；副手 Lithe Blade 不在他們最常用的底子裡，副手也該列入以後的更換。
 
 ## 價格
 
